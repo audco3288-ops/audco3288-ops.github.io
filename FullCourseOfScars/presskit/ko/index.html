@@ -45,6 +45,7 @@ ul.features li{margin-bottom:10px}
 .shots figure{margin:0}
 .shots img{width:100%;display:block;border:1px solid var(--line)}
 .shots figcaption{font:13px Arial,sans-serif;color:var(--soft);padding-top:6px}
+.video iframe{width:100%;height:100%;border:0;display:block}
 .video{aspect-ratio:16/9;background:var(--panel);border:1px dashed var(--line);display:flex;align-items:center;justify-content:center;color:var(--soft);font:14px Arial,sans-serif}
 footer{padding:36px 0 60px;font:13px Arial,sans-serif;color:var(--soft)}
 .lang{margin-top:14px;display:flex;gap:8px;align-items:center}.lang a,.lang span.cur{padding:4px 12px;border:1px solid var(--line);text-decoration:none;color:var(--soft)}.lang span.cur{border-color:var(--gold);color:var(--ink)}
@@ -60,8 +61,8 @@ footer{padding:36px 0 60px;font:13px Arial,sans-serif;color:var(--soft)}
     <h1>Full Course of Scars<br><span>Last Tasting</span></h1>
     <p class="tagline">지친 요리사의 꿈속에서 식재료 손질은 곧 전투가 된다. 그리고 모든 흉터는 간직할 만한 기억이다.</p>
     <div class="btns">
-      <a class="btn primary" href="#demo">데모 플레이</a>
-      <a class="btn" href="#trailer">플레이 영상</a>
+      <a class="btn primary" href="#trailer">트레일러 보기</a>
+      <a class="btn" href="#demo">데모 안내</a>
       <a class="btn" href="#contact">연락처</a>
     </div>
   </div>
@@ -113,8 +114,9 @@ footer{padding:36px 0 60px;font:13px Arial,sans-serif;color:var(--soft)}
 </section>
 
 <section id="trailer">
-  <h2>플레이 영상</h2>
-  <div class="video"><span class="todo">[YouTube / Vimeo 영상 — 영어 자막 플레이 영상]</span></div>
+  <h2>데모 트레일러</h2>
+  <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/74HeaJebWJY" title="Full Course of Scars: Last Tasting — 데모 트레일러" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>
+  <p><a href="https://youtu.be/74HeaJebWJY">YouTube에서 보기</a> · 영어 자막 제공.</p>
 </section>
 
 <section>
@@ -132,8 +134,8 @@ footer{padding:36px 0 60px;font:13px Arial,sans-serif;color:var(--soft)}
 
 <section id="demo">
   <h2>데모</h2>
-  <p>타이틀 → 1스테이지 → 2스테이지 첫 보스 등장까지 (약 <span class="todo">[플레이 시간]</span>). Windows PC, 키보드·마우스.</p>
-  <p><a class="btn primary" href="#"><span class="todo">[itch.io 데모 링크]</span></a></p>
+  <p>타이틀 → 1스테이지 → 2스테이지 첫 보스 등장까지 (약 10분). Windows PC, 키보드·마우스.</p>
+  <p>데모 빌드는 심사·언론 관계자에게 비공개로 제공합니다. 필요하시면 연락해 주세요.</p>
   <p style="font:14px Arial,sans-serif;color:var(--soft)">조작: WASD 이동 · Shift 달리기 · Shift 두 번 구르기 · Space 점프 · 마우스 시점 · 좌클릭 칼질·트위저 집기 · 우클릭 가드·흘려내기·붙잡기 · E 줍기 · R 날 세우기 · 1~4 도구</p>
 </section>
 
